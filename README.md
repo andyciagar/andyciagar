@@ -1,11 +1,12 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Andy%20Paul%20Garcia%20Baque&fontSize=35&fontAlignY=40"/>
 </p>
+
 # 👋 Hola, soy Andy Paul Garcia Baque
 
-🎓 **Estudiante de Ingeniería en Software**
-🏛️ **Universidad Laica Eloy Alfaro de Manabí (ULEAM)**
-📍 **Manta, Ecuador**
+🎓 **Estudiante de Ingeniería en Software**  
+🏛️ **Universidad Laica Eloy Alfaro de Manabí (ULEAM)**  
+📍 **Manta, Ecuador**  
 📚 **5to Semestre**
 
 ---
@@ -22,67 +23,41 @@ Actualmente continúo fortaleciendo mis conocimientos en programación y explora
 
 ## 📊 Perfil Académico
 
+- **Nombre:** Andy Paul Garcia Baque
+- **Carrera:** Ingeniería en Software
+- **Universidad:** ULEAM
+- **Semestre:** 5to
+- **Ubicación:** Manta, Ecuador
 
-Nombre: Andy Paul Garcia Baque
-Carrera: Ingeniería en Software
-Universidad: ULEAM
-Semestre: 5to
-Ubicación: Manta, Ecuador
-Intereses:
-  - Desarrollo Web
-  - Desarrollo Móvil
-  - Inteligencia Artificial
-  - Bases de Datos
+### Áreas de interés
 
+- 🌐 Desarrollo Web
+- 📱 Desarrollo Móvil
+- 🤖 Inteligencia Artificial
+- 🗄️ Bases de Datos
 
 ---
 
 ## 💻 Competencias Técnicas
 
-### 🐍 Python
-
-
-███████░░░ 70%
-
-
-### 🌐 HTML
-
-
-███████░░░ 70%
-
-
-### 📜 JavaScript
-
-
-██████░░░░ 60%
-
-
-### 🗄️ SQL
-
-
-██████░░░░ 60%
-
-
-### 🔧 Git & GitHub
-
-██████░░░░ 60%
-
+| Tecnología | Nivel |
+|------------|-------|
+| 🐍 Python | ███████░░░ 70% |
+| 🌐 HTML | ███████░░░ 70% |
+| 📜 JavaScript | ██████░░░░ 60% |
+| 🗄️ SQL | ██████░░░░ 60% |
+| 🔧 Git & GitHub | ██████░░░░ 60% |
 
 ---
 
 ## 🎯 Fortalezas
 
-🤝 Trabajo en equipo
-
-🧩 Resolución de problemas
-
-📚 Aprendizaje continuo
-
-💡 Adaptabilidad
-
-📈 Pensamiento analítico
-
-🎯 Compromiso con el aprendizaje práctico
+- 🤝 Trabajo en equipo
+- 🧩 Resolución de problemas
+- 📚 Aprendizaje continuo
+- 💡 Adaptabilidad
+- 📈 Pensamiento analítico
+- 🎯 Compromiso con el aprendizaje práctico
 
 ---
 
@@ -90,7 +65,7 @@ Intereses:
 
 ### 🎟️ Sistema de Boletería
 
-Aplicación desarrollada en Python con autenticación de usuarios, generación de boletos y conexión a bases de datos.
+Aplicación desarrollada en Python con autenticación de usuarios, generación de boletos y conexión con bases de datos.
 
 ### 📊 Minería de Datos con Orange
 
@@ -108,72 +83,64 @@ Diseño y administración de bases de datos relacionales utilizando SQL y Postgr
 
 ## 📈 Ruta de Aprendizaje
 
-
-✔ Fundamentos de Programación
-✔ Bases de Datos Relacionales
-✔ Git y GitHub
-✔ Desarrollo Web Básico
-✔ Programación Orientada a Objetos
-⬜ Desarrollo Web Avanzado
-⬜ Desarrollo Móvil
-⬜ Inteligencia Artificial Aplicada
-⬜ Arquitectura de Software Avanzada
-⬜ Cloud Computing
-⬜ DevOps
-
+- ✅ Fundamentos de Programación
+- ✅ Bases de Datos Relacionales
+- ✅ Git y GitHub
+- ✅ Desarrollo Web Básico
+- ✅ Programación Orientada a Objetos
+- ⬜ Desarrollo Web Avanzado
+- ⬜ Desarrollo Móvil
+- ⬜ Inteligencia Artificial Aplicada
+- ⬜ Arquitectura de Software Avanzada
+- ⬜ Cloud Computing
+- ⬜ DevOps
 
 ---
 
 ## 🚀 Objetivos Actuales
 
-* 🤖 Aprender más sobre Inteligencia Artificial.
-* 🌐 Fortalecer habilidades de desarrollo web.
-* 📱 Explorar tecnologías para desarrollo móvil.
-* 💼 Construir proyectos para mi portafolio profesional.
-* 📚 Continuar aprendiendo nuevas tecnologías relacionadas con el software.
+- 🤖 Aprender más sobre Inteligencia Artificial.
+- 🌐 Fortalecer habilidades en desarrollo web.
+- 📱 Explorar tecnologías móviles.
+- 💼 Construir proyectos para mi portafolio.
+- 📚 Aprender nuevas tecnologías relacionadas con el desarrollo de software.
 
 ---
 
 ## 🌎 Idiomas
 
-🇪🇨 Español — Nativo
-
-🇺🇸 Inglés — B1
+- 🇪🇨 Español — Nativo
+- 🇺🇸 Inglés — B1
 
 ---
 
 ## 📫 Contacto
 
-📧 Correo Institucional
+📧 **Correo Institucional**  
+**e1315170918@live.uleam.edu.ec**
 
-
-e1315170918@live.uleam.edu.ec
-
-
-📧 Correo Personal
-
-
-andy24garcia@hotmail.com
-
+📧 **Correo Personal**  
+**andy24garcia@hotmail.com**
 
 ---
 
 ## 📊 Estadísticas de GitHub
 
-
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=andyciagar&show_icons=true&theme=transparent"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andyciagar&layout=compact&theme=transparent"/>
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=andyciagar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=andyciagar&layout=compact&theme=tokyonight"/>
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=andyciagar&theme=tokyonight"/>
+</p>
 
 ---
 
 ## 🌟 Filosofía Personal
 
-> "La tecnología evoluciona constantemente, por eso considero que el aprendizaje continuo es una de las habilidades más importantes para cualquier profesional del software."
+> *"La tecnología evoluciona constantemente, por eso considero que el aprendizaje continuo es una de las habilidades más importantes para cualquier profesional del software."*
 
 ---
 
-### Gracias por visitar mi perfil 👨‍💻
-
+### ¡Gracias por visitar mi perfil! 👨‍💻
